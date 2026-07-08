@@ -42,20 +42,27 @@ A Random Forest classifier is trained on the selected features to identify known
 ---
 
 ## Project Structure
-IoMT-IDS-GWO-RF-AE/
+
+```text
+Hybrid-ML-DL-IDS-IOMT-GWO/ 
 │
 ├── notebooks/
-│ └── iomt_ids.ipynb
+│   └── iomt_ids.ipynb
+│
 ├── src/
-│ └── model.py
+│   └── model.py
+│
 ├── data/
-│ └── README.md
+│   └── README.md
+│
 ├── results/
+│
 ├── README.md
+│
 ├── requirements.txt
+│
 └── .gitignore
-
-
+```
 ---
 
 ## Dataset
