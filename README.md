@@ -1,4 +1,4 @@
-# IoMT Intrusion Detection System using GWO, Random Forest, and Autoencoder
+# Hybrid Machine Learning and Deep Learning Framework for Intrusion Detection in IoMT Using Grey Wolf Optimizer
 
 ## Overview
 The rapid adoption of Internet of Medical Things (IoMT) devices in healthcare has significantly increased the attack surface for cyber threats. Traditional intrusion detection systems (IDS) are often rule-based and fail to detect evolving or zero-day attacks.
@@ -46,15 +46,11 @@ IoMT-IDS-GWO-RF-AE/
 │
 ├── notebooks/
 │ └── iomt_ids.ipynb
-│
 ├── src/
 │ └── model.py
-│
 ├── data/
 │ └── README.md
-│
 ├── results/
-│
 ├── README.md
 ├── requirements.txt
 └── .gitignore
@@ -80,7 +76,7 @@ Expected files:
 ## Installation
 
 Clone the repository:
-https://github.com/Makeshl023/IoMT_IDS_Hybrid_System.git
+https://github.com/sabarishgopalk04/Hybrid-ML-and-DL-Framework-for-IDS-in-IoMT-Using-GWO
 
 
 Install dependencies:
